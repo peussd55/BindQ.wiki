@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment-->
 # BindQ 통합 파이프라인 요약
 --
  
@@ -123,7 +120,3 @@
 20. RFdiffusion은 하위 Dockerfile로 이미지를 생성한다.
 21. ScanNet은 별도 conda 가상환경에서 기동한다.
 22. 라이브러리 출처와 라이선스 확인 안내가 제공된다.
-
-<!--EndFragment-->
-</body>
-</html>
