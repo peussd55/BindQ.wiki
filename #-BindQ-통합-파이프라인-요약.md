@@ -1,4 +1,3 @@
-# BindQ 통합 파이프라인 요약
 ## 요약 1 – BindQ 파이프라인 전체상
 1. BindQ는 구조 기반 결합제 설계 도구들을 단일 FastAPI·Gradio 애플리케이션으로 통합해 연구 흐름을 단일 인터페이스로 제공한다.
 2. 사이드바의 Home, 결합부위 예측, RFdiffusion, ProteinMPNN, Prodigy 다섯 탭이 설계 순서를 명확히 제시해 단계별 실험을 이끈다.
